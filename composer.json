@@ -1,0 +1,39 @@
+{
+  "name": "flexi/flexi-module-events-queue",
+  "description": "Application-local durable asynchronous event queue for Flexi",
+  "version": "1.0.0",
+  "type": "flexi-module",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.4",
+    "flexi/contracts": "^5.3.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Flexi\\Modules\\EventsQueue\\": ""
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Flexi\\Modules\\EventsQueue\\Tests\\": "tests/"
+    }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6"
+  },
+  "extra": {
+    "flexi": {
+      "module-name": "EventsQueue",
+      "module-type": "infrastructure",
+      "config-files": [
+        "Config/services.json",
+        "Config/commands.json"
+      ],
+      "provides": ["async-events", "local-event-queue", "events-worker"],
+      "schema-version": 1,
+      "compatibility": {
+        "core": "^3.2"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "services": [
+    {
+      "name": "Flexi\\Modules\\EventsQueue\\Infrastructure\\Queue\\FileEventQueue",
+      "class": {
+        "name": "Flexi\\Modules\\EventsQueue\\Infrastructure\\Queue\\FileEventQueue"
+      }
+    },
+    {
+      "name": "Flexi\\Contracts\\Interfaces\\AsyncEventQueueInterface",
+      "alias": "Flexi\\Modules\\EventsQueue\\Infrastructure\\Queue\\FileEventQueue"
+    },
+    {
+      "name": "Flexi\\Modules\\EventsQueue\\Application\\UseCase\\EventsWork",
+      "class": {
+        "name": "Flexi\\Modules\\EventsQueue\\Application\\UseCase\\EventsWork",
+        "arguments": [
+          "@Flexi\\Modules\\EventsQueue\\Infrastructure\\Queue\\FileEventQueue",
+          "@Psr\\Container\\ContainerInterface",
+          "@Flexi\\Contracts\\Interfaces\\ObjectBuilderInterface"
+        ]
+      }
+    }
+  ]
+}

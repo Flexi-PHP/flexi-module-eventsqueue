@@ -1,0 +1,9 @@
+{
+  "handlers": [
+    {
+      "id": "Flexi\\Modules\\EventsQueue\\Application\\Commands\\EventsWorkCommand",
+      "cli_alias": "events:work",
+      "handler": "Flexi\\Modules\\EventsQueue\\Application\\UseCase\\EventsWork"
+    }
+  ]
+}
